@@ -1,9 +1,13 @@
 .hero {
   min-height: calc(100vh - 72px);
   padding-top: 260px;
-  background:
+  background-color: var(--color-main);
+  background-image:
     linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)),
-    url('/hero-camper.png') center / cover no-repeat;
+    url('/hero-camper.png');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
 }
 
 .content {
