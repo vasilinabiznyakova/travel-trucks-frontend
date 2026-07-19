@@ -1,0 +1,130 @@
+.page {
+  padding: 48px 0 80px;
+}
+
+.layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 64px;
+}
+
+.catalog {
+  width: 100%;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.loadMore.loadMore {
+  display: flex;
+  width: 145px;
+  min-width: 145px;
+  max-width: 145px;
+  height: 56px;
+  margin: 40px auto 0;
+  padding: 16px 32px;
+  white-space: nowrap;
+}
+
+.emptyBackdrop {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 672px;
+  margin-top: 0;
+  padding: 40px 0;
+  border-radius: 16px;
+  background-color: var(--color-inputs);
+}
+
+.emptyState {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0 48px;
+  overflow: hidden;
+  text-align: center;
+}
+
+.emptyImage {
+  width: 488px;
+  height: 463px;
+  margin-bottom: 21px;
+  object-fit: contain;
+}
+
+.emptyText {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: var(--color-main);
+}
+
+.emptyText h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 24px;
+}
+
+.emptyText p {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+}
+
+.emptyActions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  margin-top: 24px;
+}
+
+.clearButton,
+.viewAllButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-height: 40px;
+  padding: 10px 24px;
+  border: 1px solid var(--color-border);
+  border-radius: 200px;
+  background-color: var(--color-white);
+  color: var(--color-main);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+.clearButton:hover,
+.clearButton:focus-visible {
+  border-color: var(--color-accent);
+}
+
+.viewAllButton {
+  border-color: transparent;
+  background-color: var(--color-accent);
+  color: var(--color-white);
+}
+
+.viewAllButton:hover,
+.viewAllButton:focus-visible {
+  background-color: var(--color-accent-hover);
+}
+
+.message {
+  margin: 32px 0;
+  color: var(--color-text);
+  font-size: 18px;
+}

@@ -1,0 +1,160 @@
+.panel {
+  width: 360px;
+  flex-shrink: 0;
+}
+
+.locationLabel {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--color-muted);
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.locationInput {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 56px;
+  margin-bottom: 40px;
+  padding: 0 18px;
+  border-radius: 12px;
+  background-color: var(--color-inputs);
+  color: var(--color-main);
+}
+
+.locationInput input {
+  width: 100%;
+  border: 0;
+  outline: 0;
+  background-color: transparent;
+  color: var(--color-main);
+}
+
+.filtersTitle {
+  margin: 0 0 32px;
+  color: var(--color-text);
+  font-weight: 500;
+  line-height: 24px;
+}
+
+.group {
+  padding: 0;
+  margin: 0 0 32px;
+  border: 0;
+}
+
+.group legend {
+  width: 100%;
+  margin-bottom: 24px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-main);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 24px;
+}
+
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+}
+
+.radioOptions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.radioOption {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 24px;
+  padding: 0;
+  border: 0;
+  background-color: transparent;
+  color: var(--color-main);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  text-align: left;
+}
+
+.radioMark {
+  position: relative;
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  border: 1px solid var(--color-text);
+  border-radius: 50%;
+  background-color: var(--color-white);
+}
+
+.radioMarkActive::after {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: var(--color-text);
+  content: '';
+}
+
+.option {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 112px;
+  min-height: 96px;
+  padding: 16px;
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  background-color: var(--color-white);
+  color: var(--color-main);
+  font-weight: 500;
+  line-height: 24px;
+  text-align: center;
+}
+
+.on {
+  border-color: var(--color-accent);
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  margin-top: 16px;
+}
+
+.searchButton {
+  width: 100%;
+}
+
+.reset {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  width: 100%;
+  min-height: 56px;
+  padding: 16px 32px;
+  border: 1px solid var(--color-border);
+  border-radius: 200px;
+  background-color: var(--color-white);
+  color: var(--color-main);
+  font-weight: 500;
+  line-height: 24px;
+  letter-spacing: -0.01em;
+}
+
+.reset:hover,
+.reset:focus-visible {
+  border-color: var(--color-accent);
+}

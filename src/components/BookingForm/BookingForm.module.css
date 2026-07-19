@@ -1,0 +1,106 @@
+.card {
+  width: 641px;
+  padding: 44px 56px;
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  background-color: var(--color-white);
+}
+
+.titleWrap {
+  margin-bottom: 24px;
+}
+
+.titleWrap h2 {
+  margin: 0 0 8px;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 24px;
+}
+
+.titleWrap p {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.form label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.inputWrap {
+  position: relative;
+  display: block;
+}
+
+.form input,
+.form textarea {
+  width: 100%;
+  border: 1px solid transparent;
+  outline: 0;
+  border-radius: 12px;
+  background-color: var(--color-inputs);
+  color: var(--color-main);
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.form input {
+  height: 60px;
+  padding: 18px 52px 18px 18px;
+}
+
+.form textarea {
+  min-height: 118px;
+  resize: vertical;
+  padding: 18px;
+}
+
+.form .invalid {
+  border-color: var(--color-error);
+  background-color: #ffdfdf;
+}
+
+.error {
+  color: var(--color-error);
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.errorLabel {
+  position: absolute;
+  top: -13px;
+  left: 18px;
+  display: inline-flex;
+  align-items: center;
+  min-height: 16px;
+  padding: 0 8px;
+  border-radius: 8px;
+  background-color: #ffdfdf;
+  color: #ec383b;
+  font-size: 12px;
+  line-height: 16px;
+  pointer-events: none;
+}
+
+.errorIcon {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+}
+
+.submit {
+  width: 100%;
+  margin-top: 10px;
+}
