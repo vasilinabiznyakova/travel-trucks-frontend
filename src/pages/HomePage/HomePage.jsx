@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import Button from '../../components/Button/Button.jsx';
 import css from './HomePage.module.css';
 
@@ -8,7 +9,7 @@ export default function HomePage() {
         <div className={css.content}>
           <h1>Campers of your dreams</h1>
           <p>You can find everything you want in our catalog</p>
-          <Button as="a" href="/catalog" className={css.cta}>
+          <Button as={Link} to="/catalog" className={css.cta}>
             View Now
           </Button>
         </div>
