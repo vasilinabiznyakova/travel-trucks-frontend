@@ -3,7 +3,6 @@ import clsx from 'clsx';
 import { useDispatch, useSelector } from 'react-redux';
 import Button from '../Button/Button.jsx';
 import {
-  resetFilters,
   setForm,
   setLocation,
   toggleEquipment,
@@ -29,7 +28,7 @@ const vehicleTypes = [
   ['alcove', 'Alcove'],
 ];
 
-export default function FilterPanel({ onSubmit }) {
+export default function FilterPanel({ onReset, onSubmit }) {
   const dispatch = useDispatch();
   const filters = useSelector(selectFilters);
   const hasActiveFilters =
@@ -62,24 +61,27 @@ export default function FilterPanel({ onSubmit }) {
         <p className={css.filtersTitle}>Filters</p>
         <fieldset className={css.group}>
           <legend>Vehicle equipment</legend>
-          <div className={css.radioOptions}>
+          <div className={css.checkboxOptions}>
             {equipmentOptions.map(([key, label]) => (
-              <button
-                className={css.radioOption}
-                type="button"
+              <label
+                className={css.checkboxOption}
                 key={key}
-                aria-pressed={filters.equipment[key]}
-                onClick={() => dispatch(toggleEquipment(key))}
               >
+                <input
+                  className={css.checkboxInput}
+                  type="checkbox"
+                  checked={filters.equipment[key]}
+                  onChange={() => dispatch(toggleEquipment(key))}
+                />
                 <span
                   className={clsx(
-                    css.radioMark,
-                    filters.equipment[key] && css.radioMarkActive,
+                    css.checkboxMark,
+                    filters.equipment[key] && css.checkboxMarkActive,
                   )}
                   aria-hidden="true"
                 />
                 {label}
-              </button>
+              </label>
             ))}
           </div>
         </fieldset>
@@ -116,7 +118,7 @@ export default function FilterPanel({ onSubmit }) {
             <button
               className={css.reset}
               type="button"
-              onClick={() => dispatch(resetFilters())}
+              onClick={onReset}
             >
               <X size={24} />
               Clear filters

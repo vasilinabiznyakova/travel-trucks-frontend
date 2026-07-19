@@ -6,6 +6,7 @@ import clsx from 'clsx';
 import BookingForm from '../../components/BookingForm/BookingForm.jsx';
 import FeatureBadge from '../../components/FeatureBadge/FeatureBadge.jsx';
 import Loader from '../../components/Loader/Loader.jsx';
+import PageMeta from '../../components/PageMeta/PageMeta.jsx';
 import Rating from '../../components/Rating/Rating.jsx';
 import { fetchCamperById } from '../../redux/campers/operations.js';
 import {
@@ -43,15 +44,25 @@ export default function CamperDetailsPage() {
   }, [id]);
 
   if (isLoading) {
-    return <Loader />;
+    return (
+      <>
+        <PageMeta title="Camper details" />
+        <Loader />
+      </>
+    );
   }
 
   if (error) {
-    return <p className={css.message}>{error}</p>;
+    return (
+      <>
+        <PageMeta title="Camper details" />
+        <p className={css.message}>{error}</p>
+      </>
+    );
   }
 
   if (!camper) {
-    return null;
+    return <PageMeta title="Camper details" />;
   }
 
   const images = camper.gallery ?? [];
@@ -61,6 +72,7 @@ export default function CamperDetailsPage() {
 
   return (
     <div className={css.page}>
+      <PageMeta title={camper.name} />
       <div className="container">
         <section className={css.top}>
           <div className={css.gallery}>
